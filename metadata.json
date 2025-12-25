@@ -1,0 +1,8 @@
+{
+  "name": "QICK",
+  "description": "Enterprise-grade digital asset marketplace powered by Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

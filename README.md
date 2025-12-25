@@ -1,11 +1,39 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# QICK Enterprise Marketplace - MERN Edition
 
-  <h1>Built with AI Studio</h2>
+## Professional Grade Digital Asset Management System
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### Prerequisites
+- Node.js (v16+)
+- MongoDB Atlas account or local MongoDB instance
+- Git
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Installation
 
-</div>
+#### 1. Backend Setup
+```bash
+cd backend
+npm install
+cp .env.example .env
+# Update .env with your MONGODB_URI and JWT_SECRET
+npm start
+```
+
+#### 2. Frontend Setup
+```bash
+# In the project root
+npm install
+npm run dev
+```
+
+### Admin Credentials (Default Terminal Access)
+- **Terminal Phone**: 9997514480
+- **Secure Passkey**: Ayushlord4BILLIONS
+
+### Features
+- **JWT Authorization**: Secure operator handshakes.
+- **Node Persistence**: LocalStorage sync for frontend, MongoDB for backend.
+- **Matrix Dashboard**: Real-time sales velocity and node metrics.
+- **Asset CRUD**: Full lifecycle management of digital repositories.
+- **Status Ledger**: Manage order fulfillment states.
+- **Identity Control**: Block or wipe user nodes instantly.
